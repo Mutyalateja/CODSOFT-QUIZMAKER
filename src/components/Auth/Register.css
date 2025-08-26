@@ -1,0 +1,88 @@
+.register-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #f0f4ff, #dbe8ff);
+}
+
+.register-card {
+  display: flex;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  overflow: hidden;
+  max-width: 900px;
+  width: 90%;
+}
+
+.register-left {
+  flex: 1;
+  padding: 40px;
+}
+
+.register-left h2 {
+  font-size: 26px;
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+.register-left p {
+  font-size: 14px;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+.register-left form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-left input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.register-left button {
+  background: #004aad;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-left button:hover {
+  background: #003080;
+}
+
+.register-right {
+  flex: 1;
+  background: #f5faff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  min-height: 300px; /* Minimum height even without image */
+}
+
+.register-right img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .register-card {
+    flex-direction: column;
+  }
+  .register-right {
+    display: none;
+  }
+}
